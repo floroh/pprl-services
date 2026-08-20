@@ -16,7 +16,7 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
 
-        <dep.jackson.version>2.21.3</dep.jackson.version>
+        <dep.jackson.version>2.21.6</dep.jackson.version>
         <dep.jsonpath.version>2.10.0</dep.jsonpath.version>
         <dep.json-smart.version>2.6.0</dep.json-smart.version>
     </properties>
