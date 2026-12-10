@@ -31,9 +31,9 @@
 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <dep.log4j.version>2.25.5</dep.log4j.version>
-        <dep.junit.version>5.14.4</dep.junit.version>
-        <dep.jackson.version>2.21.6</dep.jackson.version>
+        <dep.log4j.version>2.25.6</dep.log4j.version>
+        <dep.junit.version>5.14.5</dep.junit.version>
+        <dep.jackson.version>2.21.9</dep.jackson.version>
         <dep.micrometer.version>1.15.12</dep.micrometer.version>
         <dep.tech.tablesaw.version>0.44.4</dep.tech.tablesaw.version>
     </properties>
