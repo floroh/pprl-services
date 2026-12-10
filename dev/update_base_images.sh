@@ -8,4 +8,4 @@ docker pull maven:3.9-eclipse-temurin-21-alpine
 docker pull eclipse-temurin:21-jre-alpine
 
 # Pull MongoDB image
-docker pull mongo:8.0
+docker pull mongo:9.0

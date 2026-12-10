@@ -1,2 +1,2 @@
-FROM mongo:8.0
+FROM mongo:9.0
 COPY mongo-init.js /docker-entrypoint-initdb.d
